@@ -158,3 +158,7 @@ This project is intended for educational and research purposes. It should not be
 Himanshu Chappala Reddy
 
 GitHub: https://github.com/Himanshu-Chappala-Reddy
+
+## Dashboard Preview
+
+![Phishing URL Detector Dashboard](screenshots/phishing-url-dashboard.png)
